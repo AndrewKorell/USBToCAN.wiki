@@ -23,13 +23,16 @@ MASK = 007F03ff
 | Loop Back Mode               | 0x40000000   |
 | Silent Mode                  | 0x80000000   |
 
+## CUBE MX View 
+
 ![image](https://github.com/user-attachments/assets/875db8bc-2f6c-42d2-a3b3-26810aea1011)
+
+## Code View 
 
 ![image](https://github.com/user-attachments/assets/e5613da2-8a4b-4376-bbd4-683a86a09c17)
 
-
-
 ## Reference Setup 
+
 
 ![image](https://github.com/user-attachments/assets/e5e71521-afeb-47a3-ba9d-26fb159c8479)
 
