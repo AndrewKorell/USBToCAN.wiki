@@ -23,7 +23,7 @@ We don't know the length of the data byte and some systems may reject the wrong 
 
 ## Payload 
 
-| D7   | B6    | B5    | B4    | B3    | B2    | B1    | B0    |
+| B7   | B6    | B5    | B4    | B3    | B2    | B1    | B0    |
 |------|-------|-------|-------|-------|-------|-------|-------|
 | CMD  | Index | Index | Sub   | Data  | Data  | Data2 | Data3 |
 |      |  Lo   |  Hi   | Index | Byte0 | Byte1 | Byte2 | Byte3 | 
