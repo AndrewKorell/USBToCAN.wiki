@@ -54,3 +54,4 @@ CAN_TxHeaderTypeDef
 # References 
 
 https://docs.octave.dev/docs/canopen-reference-guide
+https://cache.industry.siemens.com/dl/files/771/109479771/att_993267/v1/109479771_CANopen_Tutorial_V20_en.pdf
