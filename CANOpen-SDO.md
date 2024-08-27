@@ -50,3 +50,7 @@ CAN_TxHeaderTypeDef
 * StdId -> expecting 0x580 + node_id 
 * FunctionalState = DISABLE
 * TimeStamp - 0x0000 - 0xffff if Time Triggered Communications Mode Enabled. 
+
+# References 
+
+https://docs.octave.dev/docs/canopen-reference-guide
